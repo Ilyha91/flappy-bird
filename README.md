@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
 
-![Скриншот игры](preview.svg)
+![Анимированный баннер игры](preview.gif)
 
 Пиксельная Flappy Bird с улучшенной физикой, случайными трубами, сбором яиц,
 птенцами‑«щитом» и Марио, который вылезает из трубы на 15 очках.

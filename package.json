@@ -1,0 +1,16 @@
+{
+  "name": "flappy-bird-desktop",
+  "productName": "Flappy Bird",
+  "version": "1.0.0",
+  "description": "Flappy Bird - оффлайн приложение на Electron (работает без интернета)",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . FlappyBird --platform=win32 --arch=x64 --out=dist --overwrite --asar"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "@electron/packager": "^20.0.0"
+  }
+}

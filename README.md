@@ -1,10 +1,20 @@
 # 🐦 Flappy Bird — оффлайн‑игра
 
+[![Play online](https://img.shields.io/badge/Play%20online-ilyha91.github.io-2ea44f?style=for-the-badge)](https://ilyha91.github.io/flappy-bird/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+
+![Скриншот игры](preview.svg)
+
 Пиксельная Flappy Bird с улучшенной физикой, случайными трубами, сбором яиц,
 птенцами‑«щитом» и Марио, который вылезает из трубы на 15 очках.
 Работает **без интернета** — как веб‑страница или как оконное приложение (Electron).
 
 > **Управление:** клик / тап, `Space`, `↑` или `W` — взмах крылом.
+
+## 🌐 Играть онлайн
+
+👉 **https://ilyha91.github.io/flappy-bird/** — прямо в браузере (GitHub Pages).
 
 ---
 
